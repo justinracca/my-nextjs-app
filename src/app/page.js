@@ -20,11 +20,10 @@ export default function Home() {
         {/* Description */}
         <p className="text-gray-600 text-sm mb-6">
           Hello! Im a 2nd year BSIT student at Holy Cross of Davao College
-          @jstnrca Please mag run kana para may grado ako
         </p>
 
         {/* Action Button */}
-        <button className="w-full bg-blue-600 text-white py-2 px-4 rounded-lg hover:bg-blue-700 transition">
+        <button className="w-full bg-blue-600 text-white py-2 px-4 rounded-lg hover:bg-black-700 transition">
           View Profile
         </button>
       </div>
