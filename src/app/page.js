@@ -5,7 +5,7 @@ export default function Home() {
       <div className="w-full max-w-sm bg-white p-6 rounded-xl shadow-lg border text-center">
         {/* Avatar Image */}
         <img
-          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSEaTmE11Tkf32oYliR4D6jt7O8WVHEcdYQ2Qqs2DQ6AKEQ8kWTfBkOBFP&s=10"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYh2xxwdbaIhSEEdM8eKisylnzNwA0TXPkdgD_ghRMlNKmFUa2eFS0Ozg&s=10"
           alt="Profile Avatar"
           className="w-20 h-20 rounded-full mx-auto mb-4 object-cover"
         />
@@ -19,7 +19,7 @@ export default function Home() {
 
         {/* Description */}
         <p className="text-gray-600 text-sm mb-6">
-          Hello! I'm a 2nd year BSIT student at Holy Cross of Davao College #mlm
+          Hello! Im a 2nd year BSIT student at Holy Cross of Davao College #mlm
         </p>
 
         {/* Action Button */}
