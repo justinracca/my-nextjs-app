@@ -19,7 +19,8 @@ export default function Home() {
 
         {/* Description */}
         <p className="text-gray-600 text-sm mb-6">
-          Hello! Im a 2nd year BSIT student at Holy Cross of Davao College #mlm
+          Hello! Im a 2nd year BSIT student at Holy Cross of Davao College
+          @jstnrca
         </p>
 
         {/* Action Button */}
